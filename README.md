@@ -64,6 +64,8 @@ Questa raccolta è anche un plugin di Claude. Il plugin installa insieme le diec
 
 **Cosa usa il plugin.** Le skill sono solo testo: non eseguono programmi e non mandano dati da nessuna parte. Il plugin si collega a un solo server, `https://mcp.promp.it/mcp`, gestito da promp.it. Il server ha tre strumenti, tutti in sola lettura: cercare un servizio, aprirne la scheda e confrontare i conti deposito. Non chiede un account, legge solo dati pubblici, non salva niente su chi lo usa e non mostra contenuti sponsorizzati né link di affiliazione. Dà informazioni generali, non consulenza finanziaria.
 
+**Privacy.** Come tratta i dati il connettore lo spiega la sua [informativa sulla privacy](https://mcp.promp.it/it/privacy), che c'è anche [in inglese](https://mcp.promp.it/privacy).
+
 **In English.** This plugin bundles ten Italian-language skills (plain instructions, no code) and connects to one remote MCP server, `https://mcp.promp.it/mcp`, run by promp.it. The server exposes three read-only tools over the public promp.it Finance registry. It needs no account, stores no user data, and shows no sponsored content. The `zip/` folder holds the same skills packaged for upload to claude.ai.
 
 ## Licenza

@@ -8,6 +8,8 @@
     "url": "https://promp.it"
   },
   "homepage": "https://promp.it/skill",
+  "privacyPolicyUrl": "https://mcp.promp.it/privacy",
+  "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/promp-it/skill-claude-italiane",
   "license": "CC-BY-4.0",
   "keywords": ["italiano", "italian", "fisco-italiano", "burocrazia", "forfettario", "fattura-elettronica", "finance"]
