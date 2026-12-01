@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "promp-it-finance": {
+      "type": "http",
+      "url": "https://mcp.promp.it/mcp"
+    }
+  }
+}

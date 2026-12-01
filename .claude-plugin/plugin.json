@@ -1,0 +1,14 @@
+{
+  "name": "promp-it-skill-italiane",
+  "displayName": "promp.it Skill italiane",
+  "version": "1.0.0",
+  "description": "Ten Italian-language skills for Italian tax, bureaucracy, work, school and fantasy football (forfettario, e-invoicing, inheritance, public tenders, contracts, CV, letters to public offices), plus the read-only promp.it Finance registry of 750+ financial services.",
+  "author": {
+    "name": "promp.it",
+    "url": "https://promp.it"
+  },
+  "homepage": "https://promp.it/skill",
+  "repository": "https://github.com/promp-it/skill-claude-italiane",
+  "license": "CC-BY-4.0",
+  "keywords": ["italiano", "italian", "fisco-italiano", "burocrazia", "forfettario", "fattura-elettronica", "finance"]
+}

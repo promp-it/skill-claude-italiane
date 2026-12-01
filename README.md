@@ -58,6 +58,14 @@ npx skills add promp-it/skill-claude-italiane --skill forfettario -a claude-code
 
 Il comando è [skills](https://github.com/vercel-labs/skills) di Vercel Labs, open source. Copia nella cartella delle skill solo i file SKILL.md, che sono istruzioni scritte e non programmi.
 
+## Come plugin di Claude
+
+Questa raccolta è anche un plugin di Claude. Il plugin installa insieme le dieci skill e il connettore [promp.it Finance](https://promp.it), che è già nell'elenco ufficiale dei connettori di Claude. Il connettore porta dentro Claude il registro di promp.it Finance: più di 750 servizi finanziari di tutto il mondo e il confronto dei conti deposito italiani per rendimento netto, con la fonte ufficiale e la data di verifica di ogni numero.
+
+**Cosa usa il plugin.** Le skill sono solo testo: non eseguono programmi e non mandano dati da nessuna parte. Il plugin si collega a un solo server, `https://mcp.promp.it/mcp`, gestito da promp.it. Il server ha tre strumenti, tutti in sola lettura: cercare un servizio, aprirne la scheda e confrontare i conti deposito. Non chiede un account, legge solo dati pubblici, non salva niente su chi lo usa e non mostra contenuti sponsorizzati né link di affiliazione. Dà informazioni generali, non consulenza finanziaria.
+
+**In English.** This plugin bundles ten Italian-language skills (plain instructions, no code) and connects to one remote MCP server, `https://mcp.promp.it/mcp`, run by promp.it. The server exposes three read-only tools over the public promp.it Finance registry. It needs no account, stores no user data, and shows no sponsored content. The `zip/` folder holds the same skills packaged for upload to claude.ai.
+
 ## Licenza
 
 Le skill sono pubblicate con la licenza [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](LICENSE). Puoi usarle, modificarle e condividerle, anche per lavoro. Devi però citare promp.it come autore, con il link a https://promp.it, indicare la licenza e dire se le hai modificate.
