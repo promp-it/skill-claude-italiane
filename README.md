@@ -62,6 +62,8 @@ Il comando è [skills](https://github.com/vercel-labs/skills) di Vercel Labs, op
 
 Questa raccolta è anche un plugin di Claude. Il plugin installa insieme le dieci skill e il connettore [promp.it Finance](https://promp.it), che è già nell'elenco ufficiale dei connettori di Claude. Il connettore porta dentro Claude il registro di promp.it Finance: più di 750 servizi finanziari di tutto il mondo e il confronto dei conti deposito italiani per rendimento netto, con la fonte ufficiale e la data di verifica di ogni numero.
 
+Il plugin sta nella cartella [plugin](plugin). Le skill che trovi lì sono una copia di quelle nella cartella [skills](skills), e quando ne cambi una vanno tenute uguali.
+
 **Cosa usa il plugin.** Le skill sono solo testo: non eseguono programmi e non mandano dati da nessuna parte. Il plugin si collega a un solo server, `https://mcp.promp.it/mcp`, gestito da promp.it. Il server ha tre strumenti, tutti in sola lettura: cercare un servizio, aprirne la scheda e confrontare i conti deposito. Non chiede un account, legge solo dati pubblici, non salva niente su chi lo usa e non mostra contenuti sponsorizzati né link di affiliazione. Dà informazioni generali, non consulenza finanziaria.
 
 **Privacy.** Come tratta i dati il connettore lo spiega la sua [informativa sulla privacy](https://mcp.promp.it/it/privacy), che c'è anche [in inglese](https://mcp.promp.it/privacy).
