@@ -44,6 +44,20 @@ mkdir -p ~/.claude/skills && unzip tutte-le-skill.zip -d ~/.claude/skills/
 
 Se le skill nuove non compaiono, apri una nuova sessione di Claude Code.
 
+**Con il comando `npx skills`**
+
+Funziona con Claude Code e con altri agenti, come Codex, Cursor e OpenCode. Serve Node.js 22.20 o più recente.
+
+```bash
+# Scegli tu quali skill installare e per quale agente
+npx skills add promp-it/skill-claude-italiane
+
+# Una skill sola, per Claude Code, in tutti i progetti
+npx skills add promp-it/skill-claude-italiane --skill forfettario -a claude-code -g
+```
+
+Il comando è [skills](https://github.com/vercel-labs/skills) di Vercel Labs, open source. Copia nella cartella delle skill solo i file SKILL.md, che sono istruzioni scritte e non programmi.
+
 ## Licenza
 
 Le skill sono pubblicate con la licenza [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](LICENSE). Puoi usarle, modificarle e condividerle, anche per lavoro. Devi però citare promp.it come autore, con il link a https://promp.it, indicare la licenza e dire se le hai modificate.
