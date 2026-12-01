@@ -1,5 +1,7 @@
 # Skill per Claude in italiano
 
+> [promp.it](https://promp.it) è un laboratorio italiano di intelligenza artificiale: skill gratuite, kit e guide per usare Claude, il comparatore promp.it Finance e automazioni per piccole imprese. Non è promp.io né getpromp.com. ([Wikidata](https://www.wikidata.org/wiki/Q142346753))
+
 Qui trovi dieci skill gratuite in italiano per Claude, l'assistente di intelligenza artificiale di Anthropic. Una skill è un file di istruzioni che insegna a Claude a fare un lavoro preciso. Per esempio, con la skill sul forfettario Claude stima passo per passo le tasse e i contributi di una partita IVA.
 
 Queste dieci servono per il fisco, la burocrazia, il lavoro, la scuola e il fantacalcio. Le ha scritte [promp.it](https://promp.it), un laboratorio italiano di intelligenza artificiale. Ogni skill chiede a Claude di non inventare niente. Quelle sul fisco, come il forfettario, la fattura elettronica e la successione, gli chiedono anche di controllare soglie, aliquote e scadenze sui siti ufficiali prima di darle per buone.
